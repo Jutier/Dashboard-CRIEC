@@ -1,0 +1,18 @@
+[theme]
+primaryColor = "#f69041"                   # Accent
+backgroundColor = "#E5E7EB"                # Background
+secondaryBackgroundColor = "#8191a2"       # Sidebar
+textColor = "#0F2B46"                      # Textos
+font = "sans serif"
+
+[client]
+showErrorDetails = true
+showSidebarNavigation = false                # Desativar auto-navegação (usando st.page_link manual)
+
+[logger]
+level = "info"
+
+[server]
+headless = true
+port = 7383
+maxUploadSize = 20

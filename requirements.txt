@@ -1,0 +1,27 @@
+# Streamlit - Framework para criar dashboards web
+streamlit>=1.28.0
+
+# Dados e análise
+xarray>=2023.0.0           # Trabalhar com dados multidimensionais
+rioxarray>=0.14.0          # Extensão para operações geoespaciais
+geopandas>=0.13.0          # Dados geoespaciais vetoriais
+shapely>=2.0.0             # Operações geométricas
+h5netcdf>=1.2.0            # Backend para NetCDF (principal)
+h5py>=3.0.0                # Suporte para HDF5
+
+# Visualização
+plotly>=5.17.0             # Gráficos interativos para Streamlit
+pandas>=2.0.0              # Manipulação de dados
+
+# Utilidades
+numpy>=1.24.0              # Computação numérica
+
+# ============================================================================
+# NOTAS DE INSTALAÇÃO
+# ============================================================================
+# Para instalar todas as dependências:
+#   pip install -r requirements.txt
+#
+# Para executar o dashboard:
+#   streamlit run app.py
+# ============================================================================
